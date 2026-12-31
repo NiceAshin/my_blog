@@ -138,7 +138,7 @@ ThreadLocal 是一种基于斐波那契（Fibonacci）散列法存放数组开�
 
 ![threadLocal](https://cdn.jsdelivr.net/gh/NiceAshin/FileStore/blogImage/threadlocal.png)
 
->ThreadLocalMap的以[弱引用](../jvm/gc.md###弱引用)方式引用者ThreadLocal, 因此如果ThreadLocal没有被ThreadLocalMap以外的对象引用时, 那么下次GC就会回收掉ThreadLocal, 此时ThreadLocalMap中一组键值对的Key就变成了null, 
+>ThreadLocalMap的以[弱引用](../jvm/gc.md#弱引用)方式引用者ThreadLocal, 因此如果ThreadLocal没有被ThreadLocalMap以外的对象引用时, 那么下次GC就会回收掉ThreadLocal, 此时ThreadLocalMap中一组键值对的Key就变成了null,
 >对应的value也没有办法被外部访问带, 而只要Thread又强引用了ThreadLocalMap, 若Thread实例没有被GC, ThreadLocalMap就不会被回收, key为null的value就会一直占用者内存. 此时就发生了内存泄露 
 > 
 >因此, 若ThreadLocal的线程还在运行时, 若数据不再使用, 要记得调用调用ThreadLocal的remove方法移除value.

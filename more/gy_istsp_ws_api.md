@@ -111,9 +111,9 @@ date: 2026-04-04
 | userId    | 用户唯一标识           | true     | string(200) | 用户唯一标识                                                 |
 | userName  | 用户名                 | true     | string(200) | 用户姓名                                                     |
 | userInfo  | 用户详细信息           | true     | string      | json格式。用于填写用户的信息。<br />示例：用户名、手机号、住址、单位、部门等。 |
-| fontName  | 嵌入字体名称           | true     | string(15)  | 字体名。字典表:[隐写字体名称](#隐写字体名称[embed_front])    |
-| fontType  | 嵌入字体格式           | true     | string(10)  | 字体格式。字典表:[字体格式](#字体格式[font_type])            |
-| oriName   | 原始字体类别           | false    | string(10)  | 原始字体类别。字典表:[原始字体类别](#原始字体类别[ori_name])<br />若不填，则默认使用MINI |
+| fontName  | 嵌入字体名称           | true     | string(15)  | 字体名。字典表:[隐写字体名称](#隐写字体名称-embed-front)    |
+| fontType  | 嵌入字体格式           | true     | string(10)  | 字体格式。字典表:[字体格式](#字体格式-font-type)            |
+| oriName   | 原始字体类别           | false    | string(10)  | 原始字体类别。字典表:[原始字体类别](#原始字体类别原始字体类别-ori-name)<br />若不填，则默认使用MINI |
 
 **响应参数**:
 
