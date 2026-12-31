@@ -1,0 +1,164 @@
+/* VuePress 的 Markdown 仍保留原来的锚点与图片预览选择器。 */
+.reader.no-toc {
+  grid-template-columns: minmax(0, 800px);
+  justify-content: center;
+}
+.prose .source-title {
+  position: absolute;
+  visibility: hidden;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.header-anchor {
+  opacity: 0;
+  margin-left: -0.85em;
+  padding-right: 0.15em;
+  font-weight: 400;
+  text-decoration: none !important;
+}
+:is(h1, h2, h3, h4, h5, h6):hover > .header-anchor,
+.header-anchor:focus-visible {
+  opacity: 1;
+}
+.prose img,
+.prose video,
+.prose iframe {
+  max-width: 100%;
+}
+.prose img {
+  height: auto;
+  border-radius: 7px;
+}
+.prose .custom-block {
+  margin: 1.25em 0;
+  padding: 12px 18px;
+  background: var(--paper);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+}
+.prose .custom-block.warning {
+  border-color: #e4ad53;
+}
+.prose .custom-block.danger {
+  border-color: #e46c75;
+}
+.custom-block .title {
+  color: var(--txt);
+  font-weight: 600;
+}
+.custom-block .title:empty {
+  display: none;
+}
+.prose details summary {
+  cursor: pointer;
+}
+.post-nav {
+  gap: 22px;
+  flex-wrap: wrap;
+}
+.post-nav a {
+  overflow-wrap: anywhere;
+}
+.edit {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  color: var(--sub);
+  font-size: 13px;
+}
+.prose div[class*='language-'] {
+  position: relative;
+  isolation: isolate;
+  margin: 1.1em 0;
+  overflow: hidden;
+  background: var(--code);
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  --code-head: 40px;
+  --gutter: 3.1rem;
+  --code-line: 1.55rem;
+}
+.prose div[class*='language-'] pre {
+  margin: 0;
+  border: 0;
+  background: transparent;
+  position: relative;
+  padding: 14px 16px;
+  font: 14px / var(--code-line) var(--mono);
+  border-radius: 0;
+}
+.prose pre code {
+  font: inherit;
+  white-space: pre;
+}
+.prose div.line-numbers-mode pre {
+  margin-left: var(--gutter);
+}
+.line-numbers-wrapper,
+.highlight-lines {
+  position: absolute;
+  top: var(--code-head);
+  bottom: 0;
+  padding: 14px 0;
+  pointer-events: none;
+  user-select: none;
+}
+.line-numbers-wrapper {
+  left: 0;
+  width: var(--gutter);
+  text-align: center;
+  color: #8b9ab0;
+  font: 13px / var(--code-line) var(--mono);
+  border-right: 1px solid #273344;
+}
+.highlight-lines {
+  left: 0;
+  right: 0;
+  line-height: var(--code-line);
+  z-index: -1;
+}
+.highlight-lines .highlighted {
+  background: #224139;
+}
+.code-tools {
+  display: flex;
+  align-items: center;
+  height: var(--code-head);
+  padding: 0 12px 0 16px;
+  font-size: 13px;
+  background: #1a2535;
+  color: #b7c6da;
+}
+.code-tools span {
+  font-family: var(--mono);
+  margin-right: auto;
+}
+.code-tools button {
+  color: #d2dfec;
+  padding: 8px 9px;
+  border-radius: 5px;
+}
+.code-tools button:hover {
+  color: #79f2d4;
+  background: #28364a;
+}
+.folded > :not(.code-tools) {
+  display: none;
+}
+@media (max-width: 680px) {
+  .prose div[class*='language-'] {
+    --gutter: 2.3rem;
+  }
+  .prose div[class*='language-'] pre {
+    font-size: 13px;
+    padding-inline: 12px;
+  }
+  .prose .header-anchor {
+    margin-left: -0.7em;
+    padding: 0;
+  }
+}

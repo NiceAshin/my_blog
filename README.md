@@ -1,28 +1,17 @@
 ---
 home: true
-heroText: AshinBlog
-tagline: 专注于 PHP, Java, Go 与云原生的极客空间
-# heroImage: /logo.png
-heroImageStyle: {
-  maxWidth: '200px',
-  width: '100%',
-  display: block,
-  margin: '6rem auto 1.5rem',
-  borderRadius: '50%',
-  boxShadow: '0 5px 18px rgba(0,0,0,0.2)'
-}
-bgImage: '/images/home-bg.jpg'
-bgImageStyle: {
-  height: '450px'
-}
-isShowTitleInHome: false
-actionText: 阅读文章 →
-actionLink: /ai/
-features:
-- title: 架构深度
-  details: 从 DDD 到微服务，探索复杂系统的拆解与演进之道。
-- title: 基础设施
-  details: 玩转 K8s, Docker 与 Service Mesh，构建高效的云原生底座。
-- title: 全栈探索
-  details: 深度剖析 Java, Go, PHP(Yii2) 与 AI 智能工具的应用实战。
+title: AshinBlog
+sidebar: false
+heroText: Ashin
+tagline: 记录 PHP、Java、Go 开发笔记，分享云原生与 AI 实践。
+mobileTagline: 后端开发、云原生与 AI 实践笔记。
+featured:
+  - /ai/ai-agent-engineering-guide.html
+  - /ai/rag-system-design-guide.html
+  - /ground/kafka/spring-boot-kafka-practice.html
+  - /go/concurrency-patterns.html
+  - /ddd/event-source.html
+  - /cloud-native/k8s/statefulset-in-place-update.html
+  - /java/jvm/gc.html
+  - /linux/network-diagnostics.html
 ---
